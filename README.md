@@ -7,7 +7,7 @@ AI-powered business management and decision support platform for small businesse
 - Frontend: React.js
 - Styling: Tailwind CSS
 - Backend: Node.js and Express.js
-- Database: PostgreSQL
+- Database: MongoDB
 - Authentication: JWT and bcrypt
 - AI Integration: Google Gemini API
 - Deployment: Vercel and Render
